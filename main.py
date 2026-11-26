@@ -5,6 +5,9 @@ Writes one funny text message from the writer's future self to
 took sixteen years to finish. The joke is a flash of recognition —
 everyone has a five-minute job that ate a weekend — with the twist
 landing in the last line, where the shelf, against all odds, looks great.
+The entry lands because the reader recognizes the lie instantly —
+every five-minute job has a shelf of its own — and the deadpan payoff
+undercuts sixteen years of dread with one proud sentence.
 
 Judge fit (brief's top-weighted criteria, in order):
 1. On-subject: a text message from the writer's future self, sent back
